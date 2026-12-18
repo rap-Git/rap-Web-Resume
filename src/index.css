@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-light-surface: #F2EFEB;
+  --color-light-surface-container: #E8E4DF;
+  --color-light-on-surface: #171717;
+  --color-light-on-surface-variant: #454545;
+  --color-light-primary: #171717;
+  --color-light-on-primary: #F2EFEB;
+  --color-light-accent: #9C8070;
+  --color-light-outline: #CCC7C1;
+  --color-dark-surface: #141414;
+  --color-dark-surface-container: #1C1C1C;
+  --color-dark-on-surface: #F2EFEB;
+  --color-dark-on-surface-variant: #A3A3A3;
+  --color-dark-primary: #F2EFEB;
+  --color-dark-on-primary: #141414;
+  --color-dark-accent: #B89B89;
+  --color-dark-outline: #333333;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: Inter, sans-serif;
+  --font-label: "Geist Mono", monospace;
+}
+
+:root {
+  --light-surface: #F2EFEB;
+  --light-surface-container: #E8E4DF;
+  --light-on-surface: #171717;
+  --light-on-surface-variant: #454545;
+  --light-primary: #171717;
+  --light-on-primary: #F2EFEB;
+  --light-accent: #9C8070;
+  --light-outline: #CCC7C1;
+  --dark-surface: #141414;
+  --dark-surface-container: #1C1C1C;
+  --dark-on-surface: #F2EFEB;
+  --dark-on-surface-variant: #A3A3A3;
+  --dark-primary: #F2EFEB;
+  --dark-on-primary: #141414;
+  --dark-accent: #B89B89;
+  --dark-outline: #333333;
+  font-family: Inter, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+  color-scheme: light;
+}
+:root[data-theme='dark'] { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { min-width: 320px; min-height: 100vh; margin: 0; }
+button,a { font: inherit; }
+button { cursor: pointer; }
+::selection { color: #171717; background: #9C8070; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
